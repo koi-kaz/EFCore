@@ -1,0 +1,26 @@
+services: 
+  db:
+    build: ./
+    image: mariadb-efcore
+    environment:
+      # デフォルトのDB
+      MARIADB_DATABASE: dbfirst
+      # デフォルトの一般ユーザー
+      MARIADB_USER: user
+      # デフォルトの一般ユーザーのパスワード
+      MARIADB_PASSWORD: user
+      # 管理者(ユーザー名はroot)のパスワード
+      MARIADB_ROOT_PASSWORD: rootroot
+      # タイムゾーン
+      TZ: Asia/Tokyo
+    ports:
+      - "3306:3306"
+    container_name: mariadb
+    hostname: mariadb
+    volumes:
+      - ./initsql:/docker-entrypoint-initdb.d
+      - ./conf.d:/etc/mysql/conf.d
+      - db_data:/var/lib/mysql
+volumes:
+  db_data:
+    driver: local
