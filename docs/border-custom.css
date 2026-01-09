@@ -1,0 +1,27 @@
+/* @theme border-custom */
+
+@import "border";
+
+* {
+  font-family: "BIZ UDゴシック";
+}
+
+h2 {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  width: 100%;
+  border-bottom: double 8px black;
+}
+
+h3 {
+  font-size: 150%;
+}
+
+section.strong_red strong {
+  color: red;
+}
+
+section.strong_large strong {
+  font-size: 48px;
+}

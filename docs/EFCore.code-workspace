@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"markdown.marp.themes": [
+			"./border-custom.css",
+			"https://raw.githubusercontent.com/rnd195/my-marp-themes/main/border.css"
+		],
+		"markdown.marp.exportType": "html"
+	}
+}
